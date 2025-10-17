@@ -1,0 +1,16 @@
+langchain
+python-dotenv
+ipykernel
+langchain-community
+langchain-text-splitters
+pypdf
+unstructured
+arxiv
+PyMuPDF 
+requests
+langchain-huggingface
+langchain-ollama
+faiss-cpu
+chroma
+langchain-groq
+cassio
